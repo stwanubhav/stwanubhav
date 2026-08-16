@@ -155,7 +155,7 @@
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote"/>
   
   <p>
-    <img src="https://img.shields.io/badge/Made%20with%20%E2%9D%A4%EF%B8%8F%20by%20Anubhav%20Patel-000000?style=for-the-badge" />
+    <img src="https://img.shields.io/badge/Made%20with%20%E2%9D%A4%EF%B8%8F%20by%20Anubhav%20-000000?style=for-the-badge" />
   </p>
   
   <p>
