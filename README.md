@@ -1,166 +1,87 @@
-<!-- Animated Header -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&duration=3000&pause=500&color=1AF7FF&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Anubhav+Patel+%F0%9F%91%8B;Aspiring+Software+Developer;AI+%26+Web+Dev+Enthusiast;Prompt+Engineering+Expert;BCA+Student;Building+Digital+India+%F0%9F%87%AE%F0%9F%87%B3" alt="Typing SVG" />
-</div>
 
-<!-- Profile Views & Badges -->
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=stwanubhav&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/stwanubhav?label=Followers&style=social" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/stwanubhav?label=Stars&style=social" alt="Stars" />
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0E75B6&height=200&section=header&text=Anubhav%20Patel&fontSize=52&fontColor=FFFFFF&fontAlignY=36&desc=Aspiring%20Software%20Developer%20%7C%20Web%20%26%20AI&descSize=18&descAlignY=58" width="100%" alt="Anubhav Patel, Aspiring Software Developer" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=0E9BD8&center=true&vCenter=true&width=600&lines=BCA+Student;Web+Development+%26+AI;Prompt+Engineering;Building+for+Digital+India" alt="BCA Student, Web Development and AI, Prompt Engineering, Building for Digital India" />
 
 <br/>
 
-<!-- About Me Section -->
-<h2 align="center">👨‍💻 About Me</h2>
+<a href="https://linkedin.com/in/stwanubhav"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:stwanubhavbusiness@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://x.com/stwanubhav"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://instagram.com/stw_anubhav"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 
-<div align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="Coding GIF"/>
-</div>
+<br/><br/>
 
-<br/>
-
-<table align="center">
-  <tr>
-    <td>🎓</td>
-    <td><b>BCA Student</b> - Pursuing Bachelor's in Computer Applications</td>
-  </tr>
-  <tr>
-    <td>🌐</td>
-    <td><b>AI & Web Dev Enthusiast</b> - Passionate about modern web technologies</td>
-  </tr>
-  <tr>
-    <td>🧠</td>
-    <td><b>Prompt Engineering</b> - Expert in crafting effective AI prompts</td>
-  </tr>
-  <tr>
-    <td>🚀</td>
-    <td><b>Problem Solver</b> - Building impactful tech solutions for real-world challenges</td>
-  </tr>
-  <tr>
-    <td>🇮🇳</td>
-    <td><b>Digital India Mission</b> - Contributing to India's technological growth</td>
-  </tr>
-</table>
-
-<br/>
-
-<!-- Tech Stack Section -->
-<h2 align="center">🛠️ Tech Stack & Tools</h2>
-
-<div align="center">
-  
-### 🚀 Languages & Frameworks
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=yellow" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-e34f26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-</p>
-
-### 🌐 Web Development
-<p>
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
-
-### 🚀 Deployment & DevOps
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
-</p>
-
-### 💻 Operating Systems
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" />
-  <img src="https://img.shields.io/badge/Windows_11-0078D6?style=for-the-badge&logo=windows-11&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white" />
-</p>
-
-### 🧠 AI & Machine Learning
-<p>
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-</p>
+<img src="https://komarev.com/ghpvc/?username=stwanubhav&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile views" />
 
 </div>
 
+---
+
+## 👨‍💻 About Me
+
+I'm a **BCA student** who enjoys building web applications and exploring how AI can solve real-world problems.
+
+- 🎓 Pursuing a Bachelor's in Computer Applications
+- 🌐 Focused on full-stack web development
+- 🧠 Interested in AI applications and prompt engineering
+- 🇮🇳 Motivated to contribute to India's digital growth
+
+## 🎯 What I'm Working Towards
+
+- Becoming a full-stack and AI developer
+- Building AI-powered applications
+- Contributing to open source
+- Strengthening my cloud and DevOps skills
+
+<!--
+## 🚀 Featured Projects
+Fill in your real projects, then delete the comment markers around this section.
+
+| Project | What it does | Built with |
+|---------|--------------|------------|
+| [Project name](https://github.com/stwanubhav/REPO) | One line about the problem it solves | React, Node.js |
+| [Project name](https://github.com/stwanubhav/REPO) | One line about the problem it solves | Python |
+-->
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,c,cpp" alt="Python, JavaScript, TypeScript, C, C++" />
+
+**Web and Database**
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,html,css,tailwind,mysql" alt="React, Node.js, HTML, CSS, Tailwind CSS, MySQL" />
+
+**Cloud and DevOps**
+
+<img src="https://skillicons.dev/icons?i=docker,githubactions,vercel,netlify,cloudflare" alt="Docker, GitHub Actions, Vercel, Netlify, Cloudflare" />
 <br/>
+<img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white" alt="Render" />
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
 
-<!-- GitHub Stats Section -->
-<h2 align="center">📊 GitHub Analytics</h2>
+**Operating Systems**
 
-<div align="center">
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=stwanubhav&theme=tokyonight&hide_border=true&background=0D1117&stroke=1AF7FF&ring=1AF7FF&fire=FF6B6B&currStreakLabel=1AF7FF&sideNums=1AF7FF&currStreakNum=1AF7FF&sideLabels=FFFFFF&dates=FFFFFF" />
-</div>
-<!-- Contribution Graph -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=stwanubhav&bg_color=0D1117&color=1AF7FF&line=1AF7FF&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Graph"/>
-</div>
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,kali,windows" alt="Linux, Ubuntu, Kali Linux, Windows" />
 
-<br/>
-
-<!-- Goals Section -->
-<h2 align="center">🎯 Current Goals</h2>
+## 📊 GitHub Activity
 
 <div align="center">
-  
-| 🎯 Goal | 📊 Progress |
-|---------|------------|
-| Full-Stack & AI Developer | ⭐⭐⭐⭐ |
-| Build AI-Powered Applications | ⭐⭐⭐ |
-| Open Source Contributions | ⭐⭐⭐ |
-| Digital India Initiative | ⭐⭐ |
-| Master Cloud Technologies | ⭐⭐ |
+
+<img src="https://streak-stats.demolab.com/?user=stwanubhav&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=stwanubhav&bg_color=0D1117&color=1AF7FF&line=0E75B6&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution graph" />
 
 </div>
 
-<br/>
-
-<!-- Connect Section -->
-<h2 align="center">📫 Let's Connect!</h2>
+---
 
 <div align="center">
-  <a href="mailto:stwanubhavbusiness@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://instagram.com/stw_anubhav" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
-  <a href="https://github.com/stwanubhav" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://linkedin.com/in/stwanubhav" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://twitter.com/stwanubhav" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" />
-  </a>
-</div>
 
-<br/>
+**Open to collaboration and learning opportunities. Feel free to reach out.**
 
-<!-- Footer -->
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote"/>
-  
-  <p>
-    <img src="https://img.shields.io/badge/Made%20with%20%E2%9D%A4%EF%B8%8F%20by%20Anubhav%20-000000?style=for-the-badge" />
-  </p>
-  
-  <p>
-    <b>⭐️ If you find my work impressive, don't forget to follow and star!</b>
-  </p>
-  
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0E75B6&height=100&section=footer" width="100%" alt="" />
+
 </div>
