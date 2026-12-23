@@ -82,6 +82,6 @@ Fill in your real projects, then delete the comment markers around this section.
 
 **Open to collaboration and learning opportunities. Feel free to reach out.**
 
-<img src="./footer.svg" width="100%" alt="" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:0E75B6&height=100&section=footer" width="100%" alt="" />
 
 </div>
